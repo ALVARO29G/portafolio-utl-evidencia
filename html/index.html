@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords"
+        content="portafolio UTL, Ingeniería de Software, Java, C, Soporte Técnico, bilingüe, proyectos universitarios">
+    <title>Portafolio de Evidencias - Álvaro Giovanni Ortiz Ramírez</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <h1>Álvaro Giovanni Ortiz Ramírez</h1>
+        <p>Estudiante de Ingeniería de Software (4.º Cuatrimestre UTL)</p>
+        <nav>
+            <a href="#personal"><i class="fas fa-user"></i> Datos</a>
+            <a href="#academica"><i class="fas fa-book"></i> Formación</a>
+            <a href="#laboral"><i class="fas fa-cogs"></i> Experiencia/Habilidades</a>
+            <a href="#contacto"><i class="fas fa-envelope"></i> Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="personal" class="card">
+            <h2><i class="fas fa-user-circle"></i> Perfil Profesional</h2>
+            <meta name="keywords" content="perfil UTL, estudiante ingeniería, idiomas, auxiliar soporte">
+            <p>Estudiante proactivo de Ingeniería de Software con enfoque en el desarrollo multiplataforma (C, Java). Poseo habilidades de comunicación bilingües (Inglés, Francés y Español Nativo) y
+                experiencia en soporte técnico, lo que me permite resolver problemas de forma eficiente y trabajar
+                en entornos internacionales.</p>
+            <ul>
+                <li>Universidad: UTL - Universidad Tecnológica de León</li>
+                <li>Cuatrimestre: 4º</li>
+                <li>Email: ortizalvarogiovanni@gmail.com - 88165@alumnos.utleon.edu.mx</li>
+            </ul>
+            <p>Mi presentación rápida (en Francés):</p>
+            <audio controls>
+                <source src="../media/presentacion.mp3" type="audio/mpeg">
+                Tu navegador no soporta el audio.
+            </audio>
+        </section>
+
+        <section id="academica" class="card">
+            <h2><i class="fas fa-graduation-cap"></i> Formación</h2>
+            <meta name="keywords" content="proyectos Java, programación C, algoritmia, estructura de datos UTL">
+            <div class="entrada">
+                <h3>Ingeniería de Software</h3>
+                <p>Institución: Universidad Tecnológica de León (UTL)</p>
+                <p>Conocimientos Clave (4º Cuatrimestre):</p>
+                <ul>
+                    <li>Programación Orientada a Objetos (Java): Desarrollo de aplicaciones con interfaces básicas.
+                    </li>
+                    <li>Programación Estructurada (C): Manejo de memoria, punteros y algoritmia.</li>
+                    <li>Bases de Datos: Fundamentos de SQL (MySQL).</li>
+                </ul>
+            </div>
+            <div class="entrada">
+                <h3>Certificación de Idiomas</h3>
+                <p>Niveles: Inglés A2, B1 (en proceso), Francés A2, B1+ (en proceso)</p>
+            </div>
+        </section>
+
+        <section id="laboral" class="card">
+            <h2><i class="fas fa-briefcase"></i> Experiencia y Dominio Técnico</h2>
+            <meta name="keywords"
+                content="auxiliar soporte técnico, troubleshooting, mantenimiento preventivo, sistemas operativos">
+            <div class="entrada">
+                <h3>Auxiliar de Soporte Técnico</h3>
+                <p>Experiencia: 1 año de experiencia en el departamento de Soporte Técnico, principalmente 
+                    en documentación de fallas recurrentes para el equipo, aplicando lógica de causa-efecto similar a la necesaria en la algoritmia de software..
+                </p>
+                <p>Responsabilidades: Diagnóstico y resolución de problemas de hardware; mantenimiento
+                    preventivo de equipos.</p>
+            </div>
+            <div class="entrada">
+                <h3>Habilidades Técnicas</h3>
+                <p><i class="fab fa-java"></i> Java | <i class="fas fa-code"></i> C | <i class="fas fa-database"></i>
+                    SQL Básico | <i class="fas fa-tools"></i> Troubleshooting</p>
+                <p><i class="fas fa-globe"></i> Inglés y Francés Técnico</p>
+            </div>
+        </section>
+
+        <section id="contacto" class="card">
+            <h2><i class="fas fa-envelope"></i> Contacto</h2>
+            <form action="submit_form.php" method="POST">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensaje">Mensaje (en español, inglés o francés):</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Álvaro Giovanni Ortiz Ramírez. Estudiante UTL, 4.º Cuatrimestre. </p>
+    </footer>
+</body>
+
+</html>
